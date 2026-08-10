@@ -2,6 +2,7 @@
 /build/
 /dist/
 /target/
+**/dist/
 *.exe
 *.dll
 *.so
@@ -9,9 +10,16 @@
 
 # 依赖目录
 /node_modules/
+**/node_modules/
 /vendor/
 /.venv/
 /env/
+
+# 环境与数据
+.env
+backend/.env
+backend/data/
+*.db
 
 # IDE 配置
 /.vscode/
@@ -27,3 +35,10 @@ Thumbs.db
 *.log
 *.tmp
 /temp/
+
+/.cursor/
+AGENTS.md
+CLAUDE.md
+README.md
+
+/docs/

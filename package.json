@@ -1,0 +1,21 @@
+{
+  "name": "pulse",
+  "version": "0.3.0",
+  "private": true,
+  "description": "轻量级系统监控与 Docker / PM2 管理工具",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w frontend && npm run build -w backend",
+    "build:backend": "npm run build -w backend",
+    "build:frontend": "npm run build -w frontend"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

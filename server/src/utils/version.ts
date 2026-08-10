@@ -6,13 +6,13 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 let cachedVersion: string | null = null;
 
-/** Product version from root package.json (fallback: backend package.json). */
+/** Product version from root package.json (fallback: server package.json). */
 export function getAppVersion(): string {
   if (cachedVersion) return cachedVersion;
 
   const candidates = [
-    join(__dirname, '../../../package.json'), // src -> backend -> root
-    join(__dirname, '../../package.json'), // dist -> backend package
+    join(__dirname, '../../../package.json'), // src -> server -> root
+    join(__dirname, '../../package.json'), // dist -> server package
   ];
 
   for (const path of candidates) {

@@ -1,18 +1,19 @@
 {
   "name": "pulse",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "private": true,
   "description": "轻量级系统监控与 Docker / PM2 管理工具",
   "workspaces": [
-    "backend",
-    "frontend"
+    "server",
+    "client"
   ],
   "scripts": {
-    "dev:backend": "npm run dev -w backend",
-    "dev:frontend": "npm run dev -w frontend",
-    "build": "npm run build -w frontend && npm run build -w backend",
-    "build:backend": "npm run build -w backend",
-    "build:frontend": "npm run build -w frontend"
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client && npm run build -w server",
+    "build:server": "npm run build -w server",
+    "build:client": "npm run build -w client",
+    "start": "npm run start -w server"
   },
   "engines": {
     "node": ">=18"

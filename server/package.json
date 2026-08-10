@@ -1,6 +1,6 @@
 {
-  "name": "@pulse/backend",
-  "version": "0.3.0",
+  "name": "@pulse/server",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {

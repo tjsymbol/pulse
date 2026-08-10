@@ -19,6 +19,10 @@ export default defineConfig({
       '@': join(dirname(fileURLToPath(import.meta.url)), 'src'),
     },
   },
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+  },
   server: {
     port: 5173,
     proxy: {

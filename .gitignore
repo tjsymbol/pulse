@@ -17,8 +17,8 @@
 
 # 环境与数据
 .env
-backend/.env
-backend/data/
+server/.env
+server/data/
 *.db
 
 # IDE 配置
@@ -36,9 +36,6 @@ Thumbs.db
 *.tmp
 /temp/
 
-/.cursor/
+.cursor/
 AGENTS.md
 CLAUDE.md
-README.md
-
-/docs/
